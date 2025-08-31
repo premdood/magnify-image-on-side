@@ -19,7 +19,7 @@ body {
   align-items: center;
 }
 
-/* Small preview image */
+/* small preview image */
 .preview {
   position: relative;
 }
@@ -29,7 +29,7 @@ body {
   height: 400px;
 }
 
-/* Lens */
+/* lens */
 .lens {
   position: absolute;
   opacity: 0.5;
@@ -37,7 +37,7 @@ body {
   display: none;
 }
 
-/* Zoomed view */
+/* zoom view */
 .zoom {
   border: 1px solid black;
   overflow: hidden;
