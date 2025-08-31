@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #333;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Small preview image */
+.preview {
+  position: relative;
+}
+
+.preview img {
+  width: auto;
+  height: 400px;
+}
+
+/* Lens */
+.lens {
+  position: absolute;
+  opacity: 0.5;
+  background: rgba(255, 255, 255, 0.5);
+  display: none;
+}
+
+/* Zoomed view */
+.zoom {
+  border: 1px solid black;
+  overflow: hidden;
+  position: relative;
+  display: none;
+}
+
+.zoom img {
+  position: absolute;
+}

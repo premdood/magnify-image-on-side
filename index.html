@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Side By Side Magnifier</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Small image with lens -->
+      <div class="preview" id="preview">
+        <img
+          id="smallImage"
+          src="https://images.pexels.com/photos/842711/pexels-photo-842711.jpeg"
+          alt="Preview"
+        />
+        <div id="lens" class="lens"></div>
+      </div>
+
+      <!-- Zoomed image -->
+      <div class="zoom" id="zoom">
+        <img
+          id="zoomImage"
+          src="https://images.pexels.com/photos/842711/pexels-photo-842711.jpeg"
+          alt="Zoomed"
+        />
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
